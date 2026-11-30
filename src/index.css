@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  background: #faf8f6;
+  min-height: 100vh;
+}
+
+select option {
+  background: #5a0f0f;
+  color: #fff;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f1ee;
+}
+::-webkit-scrollbar-thumb {
+  background: #c9943a;
+  border-radius: 6px;
+}
+
+@media print {
+  button {
+    display: none !important;
+  }
+}
